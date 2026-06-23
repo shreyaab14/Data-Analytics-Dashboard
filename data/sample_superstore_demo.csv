@@ -1,0 +1,21 @@
+Order ID,Order Date,Ship Date,Customer ID,Customer Name,Segment,Country,State,City,Region,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit,Postal Code,Ship Mode
+CA-2018-152156,2018-11-08,2018-11-11,CG-12520,Cara Green,Consumer,United States,California,Los Angeles,West,Furniture,Bookcases,Bush Somerset Collection Bookcase,261.96,2,0.00,41.91,90036,Second Class
+CA-2018-152156,2018-11-08,2018-11-11,CG-12520,Cara Green,Consumer,United States,California,Los Angeles,West,Furniture,Chairs,Hon Deluxe Fabric Upholstered Stacking Chairs,731.94,3,0.10,219.58,90036,Second Class
+CA-2018-138688,2018-06-12,2018-06-16,DJ-12345,Derek Jones,Corporate,United States,New York,New York,East,Office Supplies,Storage,Sturdy Storage Box,14.62,2,0.00,6.87,10024,Standard Class
+CA-2018-131234,2018-04-03,2018-04-05,AM-45678,Ava Martin,Home Office,United States,Texas,Dallas,Central,Technology,Phones,Apple iPhone 8,699.99,1,0.00,140.00,75201,First Class
+CA-2018-131234,2018-04-03,2018-04-05,AM-45678,Ava Martin,Home Office,United States,Texas,Dallas,Central,Technology,Accessories,USB-C Docking Hub,89.99,1,0.05,18.00,75201,First Class
+CA-2018-100001,2018-08-19,2018-08-23,LB-11111,Liam Brown,Consumer,United States,Washington,Seattle,West,Office Supplies,Binders,Wilson Jones D-Ring Binder,15.67,2,0.00,4.20,98109,Standard Class
+CA-2018-100002,2018-09-02,2018-09-06,ES-22222,Emma Smith,Consumer,United States,Florida,Miami,South,Furniture,Tables,Global Rectangular Conference Table,479.99,1,0.20,-12.50,33101,Second Class
+CA-2018-100003,2018-10-21,2018-10-25,NO-33333,Noah Oliveira,Corporate,United States,Illinois,Chicago,Central,Technology,Storage,Western Digital External HDD,129.99,1,0.00,24.00,60601,Standard Class
+CA-2018-100004,2018-02-14,2018-02-18,IS-44444,Isha Singh,Home Office,United States,California,San Francisco,West,Technology,Phones,Samsung Galaxy S9,599.99,1,0.00,120.00,94105,First Class
+CA-2018-100005,2018-12-28,2018-12-31,CG-12520,Cara Green,Consumer,United States,California,Los Angeles,West,Office Supplies,Paper,Xerox Multi-Use Copy Paper,23.50,3,0.00,8.10,90036,Second Class
+CA-2019-200001,2019-01-10,2019-01-12,DJ-12345,Derek Jones,Corporate,United States,New York,Buffalo,East,Furniture,Bookcases,Sauder Wood Bookcase,198.75,1,0.15,29.50,14201,Standard Class
+CA-2019-200002,2019-02-07,2019-02-10,AM-45678,Ava Martin,Home Office,United States,Texas,Austin,Central,Office Supplies,Labels,Avery Shipping Labels,12.48,4,0.00,5.20,73301,First Class
+CA-2019-200003,2019-03-15,2019-03-19,LB-11111,Liam Brown,Consumer,United States,Washington,Seattle,West,Furniture,Chairs,Office Star Task Chair,174.89,2,0.10,38.10,98109,Standard Class
+CA-2019-200004,2019-04-22,2019-04-26,ES-22222,Emma Smith,Consumer,United States,Florida,Orlando,South,Technology,Accessories,Logitech Wireless Mouse,39.99,2,0.00,11.50,32801,Second Class
+CA-2019-200005,2019-05-18,2019-05-22,NO-33333,Noah Oliveira,Corporate,United States,Illinois,Peoria,Central,Office Supplies,Envelopes,Quality Park Security Envelopes,18.24,3,0.00,6.40,61602,Standard Class
+CA-2019-200006,2019-06-30,2019-07-03,IS-44444,Isha Singh,Home Office,United States,California,San Jose,West,Technology,Phones,Google Pixel 3a,399.99,1,0.05,87.25,95112,First Class
+CA-2019-200007,2019-07-11,2019-07-15,CG-12520,Cara Green,Consumer,United States,California,Los Angeles,West,Office Supplies,Binders,Avery Heavy-Duty Binder,27.80,2,0.00,9.10,90036,Second Class
+CA-2019-200008,2019-08-05,2019-08-08,DJ-12345,Derek Jones,Corporate,United States,New York,Albany,East,Technology,Phones,Apple iPhone 11,799.99,1,0.00,155.00,12207,Standard Class
+CA-2019-200009,2019-09-13,2019-09-17,AM-45678,Ava Martin,Home Office,United States,Texas,Dallas,Central,Furniture,Tables,Urban Wooden Coffee Table,219.99,1,0.10,24.00,75201,First Class
+CA-2019-200010,2019-10-26,2019-10-29,LB-11111,Liam Brown,Consumer,United States,Washington,Seattle,West,Office Supplies,Paper,HP Office Copy Paper,19.99,3,0.00,7.25,98109,Standard Class
